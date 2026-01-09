@@ -1,0 +1,3 @@
+config SLEEP_DETECTION
+    bool SLEEP_DETECTION
+    default y

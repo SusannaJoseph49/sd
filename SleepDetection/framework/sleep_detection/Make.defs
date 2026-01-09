@@ -1,0 +1,28 @@
+ifeq ($(CONFIG_SLEEP_DETECTION),y)
+
+MOD_CXXSRCS += mmwave/src/logger.cpp mmwave/src/MultiVector.cpp mmwave/src/people_tracking.cpp \
+               mmwave/src/radar_processor.cpp mmwave/src/tracking_info.cpp mmwave/src/utils_pointCloud.cpp \
+               mmwave/src/utils_rtdp.cpp mmwave/src/MultiArray.cpp mmwave/src/high_frequency_preprocessor.cpp \
+               mmwave/src/low_frequency_preprocessor.cpp mmwave/src/processor_queue.cpp
+
+MOD_CXXSRCS += src/sleep_detection.cpp src/sleep_detection_console.cpp src/profile_tool.cpp src/data_receiver.cpp
+
+MOD_CXXSRCS += mmwave/model/MMWProcessHandler.cpp mmwave/model/MMWInferenceHandler.cpp
+
+ifeq ($(CONFIG_MMWAVE_SENSOR_DATA),y)
+MOD_CXXSRCS += src/mmwave_data_collector.cpp
+endif
+
+MOD_CXXFLAGS += -I$(MOD_DIR)/inc
+MOD_CXXFLAGS += -I$(MOD_DIR)/src
+MOD_CXXFLAGS += -I$(MOD_DIR)/mmwave/inc
+MOD_CXXFLAGS += -I$(MOD_DIR)/mmwave/src
+MOD_CXXFLAGS += -I$(MOD_DIR)/mmwave/model
+
+MOD_CFLAGS += -I$(MOD_DIR)/inc
+MOD_CFLAGS += -I$(MOD_DIR)/src
+MOD_CFLAGS += -I$(MOD_DIR)/mmwave/inc
+MOD_CFLAGS += -I$(MOD_DIR)/mmwave/src
+MOD_CFLAGS += -I$(MOD_DIR)/mmwave/model
+
+endif

@@ -1,0 +1,21 @@
+{
+  "crc32": 10000,
+  "version": "250327",
+  "modelfile": "/res/sleep_detection/sleep_detection/mmw_ResNet.tflite",
+  "features": [],
+  "inferenceinterval": 5000,
+  "modelcode": 16843010,
+
+  "maxrowsdatabuffer": 1,
+  "rawdatacount": 49152,
+  "windowsize": 1,
+  "invokeinputcount": 44160,
+  "invokeoutputcount": 240,
+  "postprocessresultcount": 1,
+  "inferenceresultcount": 1,
+
+  "preprocessing": {
+    "mean": [],
+    "std": []
+  }
+}
